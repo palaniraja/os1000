@@ -18,6 +18,10 @@ typedef uint32_t vaddr_t;
 
 #define PAGE_SIZE 4096
 
+#define SYS_PUTCHAR 1
+#define SYS_GETCHAR 2
+#define SYS_EXIT 3
+
 #define va_list __builtin_va_list
 #define va_start __builtin_va_start
 #define va_end __builtin_va_end
