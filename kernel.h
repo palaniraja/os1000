@@ -16,6 +16,7 @@
 
 #define SSTATUS_SPIE (1 << 5)
 #define SCAUSE_ECALL 8
+#define SSTATUS_SUM (1 << 18)
 
 // The base virtual address of an application image. This needs to match the
 // starting address defined in `user.ld`.
